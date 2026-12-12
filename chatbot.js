@@ -29,8 +29,8 @@
       id: 'about',
       k: ['who', 'about', 'ritesh', 'rameshwor', 'introduce', 'intro', 'yourself', 'ko ho', 'ko hun', 'chinaunu', 'barema', 'bio', 'profile', 'summary'],
       weak: true,
-      en: "Ritesh (Rameshwor) Katuwal is a video editor, photographer and content creator. Kathmandu-born and now based in Dubai, he has 7+ years across digital marketing, SEO content, video editing and junior accounting.",
-      ne: "Ritesh (Rameshwor) Katuwal video editor, photographer ra content creator hunuhuncha. Kathmandu ma janmanu bhayeko, ahile Dubai ma basnu huncha. Digital marketing, SEO content, video editing ra junior accounting ma 7+ barsa ko anubhav cha.",
+      en: "Rameshwor Katuwal (Ritesh) is a video editor, photographer and content creator. Kathmandu-born and now based in Dubai, he has 7+ years across digital marketing, SEO content, video editing and junior accounting.",
+      ne: "Rameshwor Katuwal (Ritesh) video editor, photographer ra content creator hunuhuncha. Kathmandu ma janmanu bhayeko, ahile Dubai ma basnu huncha. Digital marketing, SEO content, video editing ra junior accounting ma 7+ barsa ko anubhav cha.",
       l: [['About', 'about.html']],
       s: ['experience', 'skills', 'contact']
     },
